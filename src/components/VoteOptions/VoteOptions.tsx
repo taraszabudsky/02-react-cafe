@@ -11,7 +11,7 @@ export default function VoteOptions({
   onVote,
   onReset,
   canReset,
-}: VoteOptionsProps)
+}: VoteOptionsProps){
   return (
     <div className={css.container}>
       <button
