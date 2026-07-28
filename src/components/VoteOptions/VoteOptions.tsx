@@ -4,14 +4,14 @@ import type { VoteType } from "../../types/votes";
 interface VoteOptionsProps {
   onVote: (type: VoteType) => void;
   onReset: () => void;
-  canReset?: boolean;
+  canReset: boolean;
 }
 
 export default function VoteOptions({
   onVote,
   onReset,
-  canReset = true,
-}: VoteOptionsProps) {
+  canReset,
+}: VoteOptionsProps)
   return (
     <div className={css.container}>
       <button
